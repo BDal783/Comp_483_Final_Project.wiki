@@ -53,7 +53,6 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 
 ## **Milestones**
 
-<img width="1616" height="886" alt="image" src="https://github.com/user-attachments/assets/d48dd21b-b530-43da-9958-168f03af95f5" />
+<img width="1298" height="923" alt="image" src="https://github.com/user-attachments/assets/c3baaf15-936d-4ad7-a7e3-6bcad9369227" />
 
-<img width="1757" height="587" alt="image" src="https://github.com/user-attachments/assets/a14ae102-8bd5-4c3c-a694-57578210cfd5" />
 
