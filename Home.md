@@ -26,7 +26,7 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 
 
 ## **Goals**
-* Create a Python based tool that can retrieve viral protein sequences of interest from NCBI or PDB, run the machine learning pipeline, and output mutation probabilities at each amino acid site.​
+* Create a Python-based tool where the user can retrieve viral protein sequences of interest from NCBI or PDB, run the machine learning pipeline, and output mutation probabilities at each amino acid site.​
 * Expand the scope of the code to work with more than SARS data
 * Clean up the inputs so it's just feeding a fasta file into MSA, then do machine learning, rather than converting fastas into Excel and then combining the Excel sheets
 
