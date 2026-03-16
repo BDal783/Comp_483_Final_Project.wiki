@@ -34,9 +34,6 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 ## **Proposed Solution**
 <img width="742" height="608" alt="Proposed Solution Flowchart" src="https://github.com/user-attachments/assets/5f540fa8-1a7a-4db6-befc-88ca18e902a6" />
 
-### <u>Overall:</u> 
-* Adapt the code given to us to create a command-line tool that retrieves a viral protein sequence of interest and outputs mutation probabilities
-
 ### <u>Pipeline:</u>
 * Using Entrez.esearch and Entrez.efetch to retrieve protein sequences of interest from NCBI based on user input
 * Align these sequences using Clustalo
