@@ -22,7 +22,7 @@ Vila JA. Analysis of proteins in the light of mutations. Eur Biophys J. 2024;53(
 
 
 ## **Context**
-The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike RBD sequences. The aim of this project is to generalize the tool to apply machine learning to predict variants in any viral protein sequence.
+The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike RBD sequences. This project aims to generalize the tool to apply machine learning to predict variants in any viral protein sequence.
 
 
 ## **Goals**
