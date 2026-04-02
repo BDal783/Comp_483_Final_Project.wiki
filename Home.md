@@ -50,6 +50,25 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
      * Build a Markov model of amino-acid transitions to capture evolutionary mutation patterns in the sequences.
      * Combine both models and rank sequence positions to identify the most likely mutation hotspots.
 
+## Data Retrieval 
+The pipeline utilizes the Entrez module from Biopython to pull FASTA sequences from NCBI. In order, to retrieve sequences the user must input a text file (Ex: proteinSearch.txt)
+including the following information: 
+
+Email: {insert email}  
+Protein name: {Insert protein}  
+Number of sequences to extract: {insert number}  
+Start date: {insert date in yyyy/mm/dd format}  
+End date: {insert date in yyyy/mm/dd format}  
+
+This process is performed using the ncbi_extract.py script in the following fashion:
+```
+python ncbi_extract.py -i proteinSearch.txt -o example_fasta.txt
+```
+However, refer to usage instructions on how to use command-line tool
+
+
+## Multiple Sequence Alignment (MSA)
+
 
 ## **Milestones**
 
