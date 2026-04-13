@@ -37,10 +37,8 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 
 ### <u>Pipeline Plan:</u>
 * Using Entrez.esearch and Entrez.efetch to retrieve protein sequences of interest from NCBI based on user input
-* Align these sequences using Clustalo
-* Clean sequences:
-     * Remove any sequences that include ambiguous amino acids X or J
-     * Replaces gaps ‘-’ with the most common amino acid in that column 
+* Remove sequences with too many ambiguous amino acids
+* Align these sequences using MAFFT 
 * Utilizing SeqIO, convert sequences into a DataFrame, with each column representing an amino acid position. The first column is the identifier for the sequence variant Ex: BA_5
 * Perform one-hot encoding for each amino acid
 * Run machine learning pipeline on sequences 
