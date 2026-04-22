@@ -3,8 +3,6 @@ Even though proteins are responsible for the majority of cell functions and are 
 
 Understanding a protein’s structure and function using sequence data involves assessing the effect of mutations (Vila, 2024). These mutations occur at the DNA level, but the resulting protein sequence can have a significant impact on the stability and, therefore, function of the protein. While amino acid substitutions are crucial to how the protein functions,  the location of mutations is also integral to understanding how protein structure and function differ across variants. Thus, identifying mutation hotspots in protein sequences is a principal problem in proteomics research. Finding mutations in protein sequences can be a challenge, highlighted by the difficulties with sequencing proteins described previously. When sequencing in a wet lab is not an option due to budget or time constraints, machine learning models, such as neural networks like Long Short-Term Memory (LSTM), can be implemented to predict point-mutation variants in a protein sequence (Diaz, 2023). While some machine learning models are trained on large, sometimes specialized, sequence or structural datasets, unsupervised learning pipelines allow for more flexibility in application to individual datasets. 
 
-The goal of this project is to modify the AEGIS (AutoEncoder-driven Genomic Insight System) framework developed by the Miller Lab to function for all viral proteins. As of now, the toolkit successfully identifies probabilities for mutation hotspots in SARS-CoV-2 Spike RBD. Here, we will modify the tool to take any viral protein sequence data and perform unsupervised machine learning to output predictions on mutation probabilities throughout sequences.
-
 
 ## **References**
 
