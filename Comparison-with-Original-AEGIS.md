@@ -14,5 +14,5 @@ In our updated AEGIS pipeline, we added a configurable filtering step that remov
 
 The original AEGIS tool utilizes ClustalΩ for multiple sequence alignment. While ClustalΩ is a widely used alignment tool, it can be relatively slow and is less commonly used in modern large-scale pipelines.
 
-In our updated framework, we instead use MAFFT, which is faster and more suitable for large viral protein datasets. MAFFT also includes an `--auto` option, which allows it to automatically select an appropriate alignment strategy based on the input data, making it more flexible and robust for varying sequence sizes and complexities.a. 
+In our updated framework, we instead use MAFFT, which is faster and more suitable for large viral protein datasets. MAFFT also includes an `--auto` option, which allows it to automatically select an appropriate alignment strategy based on the input data, making it more flexible and robust for varying sequence sizes and complexities.
   
