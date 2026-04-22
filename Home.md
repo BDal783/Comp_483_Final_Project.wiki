@@ -31,45 +31,5 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 * Clean up the inputs so it's just feeding a fasta file into MSA, then do machine learning, rather than converting fastas into Excel and then combining the Excel sheets
 
 
-## **Proposed Solution**
-### <u>Workflow:</u>
-<img width="742" height="608" alt="Proposed Solution Flowchart" src="https://github.com/user-attachments/assets/5f540fa8-1a7a-4db6-befc-88ca18e902a6" />
-
-### <u>Pipeline Plan:</u>
-* Using Entrez.esearch and Entrez.efetch to retrieve protein sequences of interest from NCBI based on user input
-* Remove sequences with too many ambiguous amino acids
-* Align these sequences using MAFFT 
-* Utilizing SeqIO, convert sequences into a DataFrame, with each column representing an amino acid position. The first column is the identifier for the sequence variant Ex: BA_5
-* Perform one-hot encoding for each amino acid
-* Run machine learning pipeline on sequences 
-     * Split into training (75%) and test (25%) datasets
-     * Train a neural network autoencoder to learn patterns in the sequences by reconstructing them from a compressed representation.
-     * Run the model multiple times with Monte Carlo dropout to estimate amino-acid probabilities and model uncertainty at each position.
-     * Build a Markov model of amino-acid transitions to capture evolutionary mutation patterns in the sequences.
-     * Combine both models and rank sequence positions to identify the most likely mutation hotspots.
-
-## Data Retrieval 
-The pipeline utilizes the Entrez module from Biopython to pull FASTA sequences from NCBI. In order, to retrieve sequences the user must input a text file (Ex: proteinSearch.txt)
-including the following information: 
-
-Email: {insert email}  
-Protein name: {Insert protein}  
-Number of sequences to extract: {insert number}  
-Start date: {insert date in yyyy/mm/dd format}  
-End date: {insert date in yyyy/mm/dd format}  
-
-This process is performed using the ncbi_extract.py script in the following fashion:
-```
-python ncbi_extract.py -i proteinSearch.txt -o example_fasta.txt
-```
-However, refer to usage instructions on how to use command-line tool
-
-
-## Multiple Sequence Alignment (MSA)
-
-
-## **Milestones**
-
-<img width="1298" height="923" alt="image" src="https://github.com/user-attachments/assets/c3baaf15-936d-4ad7-a7e3-6bcad9369227" />
 
 
