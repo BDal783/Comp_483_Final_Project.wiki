@@ -1,6 +1,6 @@
 ## **Key Differences**
 
-The original AEGIS framework was designed specifically for the SARS-CoV-2 spike protein, limiting its application to a single protein system. To extend its functionality to a broader range of viral proteins, we modified several components of the pipeline.
+The original AEGIS framework was designed specifically for the SARS-CoV-2 Spike RBD sequences, limiting its application to a single protein system. To extend its functionality to a broader range of viral proteins, we modified several components of the pipeline.
 
 Below, we summarize the key differences between the original and extended framework, along with the rationale for each change.
 
