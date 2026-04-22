@@ -21,7 +21,7 @@ The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike
 * Expand the scope of the code to work with more than SARS data
 * Clean up the inputs so it's just feeding a fasta file into MSA, then do machine learning, rather than converting fastas into Excel and then combining the Excel sheets
 
-## <u>References:</u>
+## References:
 
 Diaz DJ, Kulikova AV, Ellington AD, Wilke CO. Using machine learning to predict the effects and consequences of mutations in proteins. Curr Opin Struct Biol. 2023;78:102518. doi:10.1016/j.sbi.2022.102518.
 
