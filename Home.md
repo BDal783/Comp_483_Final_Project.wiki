@@ -4,7 +4,7 @@ COMP483 Computational Biology
 
 
 ## **Project Overview**
-The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike RBD sequences. This project aims to generalize the tool to apply machine learning to predict variants in any viral protein sequence. The goal of this project is to modify the AEGIS (AutoEncoder-driven Genomic Insight System) framework developed by the [Miller Lab](hhttps://github.com/mccainwa/Dr.Miller-Lab-MP) to function for all viral proteins. As of now, the toolkit successfully identifies probabilities for mutation hotspots in SARS-CoV-2 Spike RBD. Here, we will modify the tool to take any viral protein sequence data and perform unsupervised machine learning to output predictions on mutation probabilities throughout sequences.
+The AEGIS framework is designed to predict mutation hotspots in SARS-CoV-2 Spike RBD sequences. This project aims to generalize the tool to apply machine learning to predict variants in any viral protein sequence. The goal of this project is to modify the AEGIS (AutoEncoder-driven Genomic Insight System) framework developed by the [Miller Lab](https://github.com/mccainwa/Dr.Miller-Lab-MP) to function for all viral proteins. As of now, the toolkit successfully identifies probabilities for mutation hotspots in SARS-CoV-2 Spike RBD. Here, we will modify the tool to take any viral protein sequence data and perform unsupervised machine learning to output predictions on mutation probabilities throughout sequences.
 
 
 ## **Goals**
