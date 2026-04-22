@@ -1,4 +1,4 @@
-# Viral Protein Machine Learning Project Design Document
+# Viral Protein Machine Learning Project
 Brendon Dal, Jimmy Capecci, Leah Briscoe\
 COMP483 Computational Biology
 
