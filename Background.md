@@ -6,7 +6,7 @@ Understanding a protein’s structure and function using sequence data involves 
 The goal of this project is to modify the AEGIS (AutoEncoder-driven Genomic Insight System) framework developed by the Miller Lab to function for all viral proteins. As of now, the toolkit successfully identifies probabilities for mutation hotspots in SARS-CoV-2 Spike RBD. Here, we will modify the tool to take any viral protein sequence data and perform unsupervised machine learning to output predictions on mutation probabilities throughout sequences.
 
 
-## References:
+## **References**
 
 Diaz DJ, Kulikova AV, Ellington AD, Wilke CO. Using machine learning to predict the effects and consequences of mutations in proteins. Curr Opin Struct Biol. 2023;78:102518. doi:10.1016/j.sbi.2022.102518.
 
