@@ -6,11 +6,13 @@ Below, we summarize the key differences between the original and extended framew
 
 ### Handling gaps and ambiguous amino acids
 
-In the original AEGIS framework, ambiguous amino acids were removed, and gaps were replaced using the column-wise mode. For example, a sequence such as `AX-GYRCXP` would be transformed into `AKGYRCP`, where `K` represents the most frequent amino acid in the second column.
+In the original AEGIS framework, ambiguous amino acids were removed, and gaps were filled using the column-wise mode. For example, a sequence like `AX-GYRCXP` would be converted to `AKGYRCP`, where `K` represents the most frequent amino acid in that column. We found this approach doesn’t fully reflect biological reality, since it replaces missing or uncertain residues with a statistically “most likely” amino acid instead of preserving uncertainty in the sequence.
 
-We found that this approach may not be biologically meaningful, as it introduces artificial substitutions based on statistical frequency rather than sequence uncertainty.
+In our updated AEGIS pipeline, we added a configurable filtering step that removes sequences if they exceed a set threshold of ambiguous amino acids. We also keep gaps and ambiguous residues in the one-hot encoding scheme instead of removing or imputing them. This approach preserves uncertainty in the data rather than forcing a deterministic guess, which may be useful for capturing variability in viral mutation patterns.
 
-In our extended AEGIS pipeline, we introduce a configurable filtering step that removes sequences exceeding a defined proportion of ambiguous amino acids. In addition, gaps and ambiguous residues are retained within the one-hot encoding scheme rather than being discarded or imputed.
+### Multiple-sequence alignment
 
-This approach preserves sequence uncertainty and may provide additional information relevant to viral mutation analysis.
+The original AEGIS tool utilizes ClustalΩ for multiple sequence alignment. While ClustalΩ is a widely used alignment tool, it can be relatively slow and is less commonly used in modern large-scale pipelines.
+
+In our updated framework, we instead use MAFFT, which is faster and more suitable for large viral protein datasets. MAFFT also includes an `--auto` option, which allows it to automatically select an appropriate alignment strategy based on the input data, making it more flexible and robust for varying sequence sizes and complexities.a. 
   
