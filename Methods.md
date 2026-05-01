@@ -24,7 +24,10 @@ python ncbi_extract.py -i infile -o proteins.txt
 
 The input file (`infile`, e.g., `proteinSearch.txt`) contains the protein query information, and the output file (`proteins.txt`) is a multi-FASTA file containing the retrieved protein sequences.
 
-## 
+## filtering
+Low-quality reads are filtered using the `filter.py` script with a default 5% threshold, meaning any reads containing 5% or more ambiguous amino acids (X) are removed from analysis.
+
+
 
 
 
